@@ -1,0 +1,8 @@
+# Build directories
+Debug/
+Release/
+
+# CubeIDE 
+.metadata/
+.local_history/
+
